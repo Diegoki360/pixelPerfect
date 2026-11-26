@@ -1,6 +1,7 @@
 function VideojuegoCard({ juego }) {
+
     return (
-        <article className="bg-white rounded-lg shadow-md overflow-hidden">
+        <article className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
 
             <img
                 src={juego.imagen}
@@ -9,17 +10,19 @@ function VideojuegoCard({ juego }) {
             />
 
             <div className="p-4">
+
                 <h3 className="text-xl font-bold">
                     {juego.nombre}
                 </h3>
 
-                <p className="text-gray-500">
+                <p className="text-gray-500 dark:text-gray-300">
                     {juego.plataforma}
                 </p>
 
-                <p className="text-primary font-bold mt-2">
+                <p className="text-primary dark:text-secondary font-bold mt-2">
                     {juego.precio} €
                 </p>
+
             </div>
 
         </article>

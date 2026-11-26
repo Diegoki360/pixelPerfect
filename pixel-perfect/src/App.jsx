@@ -1,9 +1,11 @@
-import Navbar from "./components/Navbar"
+import { useState } from "react"
+import Navbar from "./components/NavBar"
+import VideojuegoCard from "./components/VideojuegoCard"
+
 import tienda from "./tienda.webp"
 import mario from "./mario.webp"
 import zelda from "./zelda.jpg"
 import metroid from "./metroid.jpg"
-import VideojuegoCard from "./components/VideojuegoCard"
 
 const juegos = [
     {
@@ -30,70 +32,91 @@ const juegos = [
 ]
 
 function App() {
+
+    const [darkMode, setDarkMode] = useState(false)
+
     return (
-        <div className="bg-gray-100 min-h-screen">
+        <div className={darkMode ? "dark" : ""}>
 
-            <Navbar />
+            <div className="bg-gray-100 dark:bg-gray-950 text-black dark:text-white min-h-screen">
 
-            <main>
-                <section id="inicio"
-                    className="flex flex-col md:flex-row items-center gap-8 p-8 bg-gray-900 text-white">
+                <Navbar
+                    darkMode={darkMode}
+                    setDarkMode={setDarkMode}
+                />
 
-                    <div className="w-full md:w-1/2">
-                        <h2 className="text-3xl md:text-5xl font-bold">
-                            Tu próxima aventura empieza aquí
+                <main>
+
+                    <section
+                        id="inicio"
+                        className="flex flex-col md:flex-row items-center gap-8 p-8 bg-gray-900 text-white"
+                    >
+
+                        <div className="w-full md:w-1/2">
+
+                            <h2 className="text-3xl md:text-5xl font-bold">
+                                Tu próxima aventura empieza aquí
+                            </h2>
+
+                            <p className="mt-4 text-gray-300">
+                                Descubre nuestra selección de videojuegos físicos.
+                            </p>
+
+                            <a
+                                href="#catalogo"
+                                className="inline-block mt-6 bg-primary px-6 py-3 rounded-lg hover:bg-red-800 transition-colors"
+                            >
+                                Explorar catálogo
+                            </a>
+
+                        </div>
+
+                        <img
+                            src={tienda}
+                            alt="Tienda de videojuegos"
+                            className="w-full md:w-1/2 rounded-lg"
+                        />
+
+                    </section>
+
+                    <section id="catalogo" className="p-8">
+
+                        <h2 className="text-3xl font-bold mb-6">
+                            Juegos destacados
                         </h2>
 
-                        <p className="mt-4 text-gray-300">
-                            Descubre nuestra selección de videojuegos físicos.
-                        </p>
+                        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
 
-                        <a href="#catalogo"
-                            className="inline-block mt-6 bg-primary px-6 py-3 rounded-lg">
-                            Explorar catálogo
-                        </a>
-                    </div>
+                            {juegos.map(juego => (
+                                <VideojuegoCard
+                                    key={juego.id}
+                                    juego={juego}
+                                />
+                            ))}
 
-                    <img
-                        src={tienda}
-                        alt="Tienda de videojuegos"
-                        className="w-full md:w-1/2 rounded-lg"
-                    />
+                        </div>
 
-                </section>
+                    </section>
 
-                <section id="catalogo" className="p-8">
+                </main>
 
-                    <h2 className="text-3xl font-bold mb-6">
-                        Juegos destacados
-                    </h2>
+                <footer className="bg-gray-900 text-white p-6 flex flex-col md:flex-row justify-between items-center gap-4">
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                    <p className="font-bold text-xl">
+                        Game Vault
+                    </p>
 
-                        {juegos.map(juego => (
-                            <VideojuegoCard key={juego.id} juego={juego} />
-                        ))}
+                    <p className="text-gray-400 text-sm">
+                        © 2026 Game Vault. Todos los derechos reservados.
+                    </p>
 
-                    </div>
+                    <a href="#inicio" className="hover:text-secondary">
+                        Volver arriba
+                    </a>
 
-                </section>
-            </main>
+                </footer>
 
-            <footer className="bg-gray-900 text-white p-6 flex flex-col md:flex-row justify-between items-center gap-4">
-
-                <p className="font-bold text-xl">
-                    Game Vault
-                </p>
-
-                <p className="text-gray-400 text-sm">
-                    © 2026 Game Vault. Todos los derechos reservados.
-                </p>
-
-                <a href="#inicio" className="hover:text-secondary">
-                    Volver arriba
-                </a>
-
-            </footer>
+            </div>
 
         </div>
     )
