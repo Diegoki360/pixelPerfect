@@ -5,4 +5,18 @@
 @theme {
     --color-primary: #bd3434;
     --color-secondary: #eebd6d;
+
+    --animate-entrada: entrada 0.8s ease-out;
+
+    @keyframes entrada {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 }

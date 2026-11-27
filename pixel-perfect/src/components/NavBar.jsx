@@ -1,8 +1,7 @@
 function Navbar({ darkMode, setDarkMode }) {
 
     return (
-        <header className="bg-primary text-white p-4 flex flex-wrap justify-between items-center gap-4">
-
+        <header className="bg-primary dark:bg-gray-950 text-white p-4 flex flex-wrap justify-between items-center gap-4">
             <h1 className="text-2xl font-bold">
                 Game Vault
             </h1>
@@ -15,7 +14,7 @@ function Navbar({ darkMode, setDarkMode }) {
 
                 <button
                     onClick={() => setDarkMode(!darkMode)}
-                    className="bg-gray-800 p-2 rounded-lg cursor-pointer"
+                    className="bg-gray-800 p-2 rounded-lg"
                     aria-label="Cambiar tema"
                 >
                     {darkMode ? "☀️" : "🌙"}
