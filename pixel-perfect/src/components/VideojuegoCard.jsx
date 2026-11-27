@@ -1,7 +1,7 @@
 function VideojuegoCard({ juego }) {
 
     return (
-        <article className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden">
+        <article className="bg-white dark:bg-gray-800 rounded-lg shadow-md overflow-hidden animate-entrada">
 
             <img
                 src={juego.imagen}

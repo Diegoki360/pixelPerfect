@@ -52,7 +52,7 @@ function App() {
                         className="flex flex-col md:flex-row items-center gap-8 p-8 bg-gray-900 text-white"
                     >
 
-                        <div className="w-full md:w-1/2">
+                        <div className="w-full md:w-1/2 animate-entrada">
 
                             <h2 className="text-3xl md:text-5xl font-bold">
                                 Tu próxima aventura empieza aquí
