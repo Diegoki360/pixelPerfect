@@ -1,224 +1,226 @@
-# \# M5 - Pixel Perfect | Game Vault
+\# M5 - Pixel Perfect | Game Vault
 
-# 
 
-# \## Descripción
 
-# 
+\## Descripción
 
-# Game Vault es una landing page de una tienda ficticia de
 
-# videojuegos físicos desarrollada con React, Vite y Tailwind CSS v4.
 
-# 
+Game Vault es una landing page de una tienda ficticia de
 
-# El objetivo de esta práctica es crear una página responsive
+videojuegos físicos desarrollada con React, Vite y Tailwind CSS v4.
 
-# utilizando las clases de utilidad de Tailwind, un sistema de
 
-# diseño personalizado y un modo oscuro.
 
-# 
+El objetivo de esta práctica es crear una página responsive
 
-# \## Cómo ejecutar el proyecto
+utilizando las clases de utilidad de Tailwind, un sistema de
 
-# 
+diseño personalizado y un modo oscuro.
 
-# Instalar las dependencias:
 
-# 
 
-# npm install
+\## Cómo ejecutar el proyecto
 
-# 
 
-# Ejecutar el proyecto:
 
-# 
+Instalar las dependencias:
 
-# npm run dev
 
-# 
 
-# \## Funcionamiento
+npm install
 
-# 
 
-# La página está dividida en cuatro secciones principales:
 
-# 
+Ejecutar el proyecto:
 
-# \- Barra de navegación con enlaces a las diferentes secciones
 
-# &#x20; y un botón para cambiar entre el modo claro y oscuro.
 
-# \- Sección principal de presentación de la tienda.
+npm run dev
 
-# \- Catálogo de videojuegos destacados.
 
-# \- Footer con información de la tienda.
 
-# 
+\## Funcionamiento
 
-# Los videojuegos se almacenan en un array de objetos y se
 
-# muestran mediante el componente reutilizable VideojuegoCard.
 
-# 
+La página está dividida en cuatro secciones principales:
 
-# La página utiliza un enfoque mobile-first, adaptando la
 
-# distribución del contenido según el tamaño de la pantalla:
 
-# 
+\- Barra de navegación con enlaces a las diferentes secciones
 
-# \- Móvil (360px): catálogo de una columna.
+&#x20; y un botón para cambiar entre el modo claro y oscuro.
 
-# \- Tablet (768px): catálogo de dos columnas.
+\- Sección principal de presentación de la tienda.
 
-# \- Escritorio (1280px): catálogo de tres columnas.
+\- Catálogo de videojuegos destacados.
 
-# 
+\- Footer con información de la tienda.
 
-# El modo oscuro se controla mediante un estado de React que
 
-# añade o elimina la clase dark del contenedor principal.
 
-# 
+Los videojuegos se almacenan en un array de objetos y se
 
-# \## Decisiones tomadas
+muestran mediante el componente reutilizable VideojuegoCard.
 
-# 
 
-# \- Utilizar Tailwind CSS v4 con configuración CSS-first.
 
-# \- Definir dos colores personalizados mediante @theme para
+La página utiliza un enfoque mobile-first, adaptando la
 
-# &#x20; mantener una identidad visual coherente.
+distribución del contenido según el tamaño de la pantalla:
 
-# \- Utilizar Flexbox para la barra de navegación, la sección
 
-# &#x20; principal y el footer.
 
-# \- Utilizar Grid para distribuir las tarjetas de videojuegos.
+\- Móvil (360px): catálogo de una columna.
 
-# \- Separar únicamente Navbar y VideojuegoCard en componentes
+\- Tablet (768px): catálogo de dos columnas.
 
-# &#x20; independientes para evitar complicar la estructura.
+\- Escritorio (1280px): catálogo de tres columnas.
 
-# \- Almacenar los videojuegos en un array local, ya que no es
 
-# &#x20; necesario utilizar una API para esta práctica.
 
-# \- Utilizar useState para controlar el modo oscuro y las
+El modo oscuro se controla mediante un estado de React que
 
-# &#x20; variantes dark: de Tailwind para modificar los estilos.
+añade o elimina la clase dark del contenedor principal.
 
-# 
 
-# \## Uso de IA
 
-# 
+\## Decisiones tomadas
 
-# Durante el desarrollo de la práctica se ha utilizado ChatGPT
 
-# como herramienta de apoyo para comprender Tailwind CSS,
 
-# organizar el desarrollo y resolver errores.
+\- Utilizar Tailwind CSS v4 con configuración CSS-first.
 
-# 
+\- Definir dos colores personalizados mediante @theme para
 
-# Algunos de los prompts utilizados han sido:
+&#x20; mantener una identidad visual coherente.
 
-# 
+\- Utilizar Flexbox para la barra de navegación, la sección
 
-# \- "vamos con la 5 para empezar que, hago un vite y que mas instalo?"
+&#x20; principal y el footer.
 
-# \- "explica las reglas de tailwind que has puesto"
+\- Utilizar Grid para distribuir las tarjetas de videojuegos.
 
-# \- "ahora que haz una checklist como la ultima vez"
+\- Separar únicamente Navbar y VideojuegoCard en componentes
 
-# \- "que es text-primary"
+&#x20; independientes para evitar complicar la estructura.
 
-# \- "no va la foto"
+\- Almacenar los videojuegos en un array local, ya que no es
 
-# \- "pasamelos completos y explica"
+&#x20; necesario utilizar una API para esta práctica.
 
-# 
+\- Utilizar useState para controlar el modo oscuro y las
 
-# La IA ha ayudado a generar ejemplos de código, explicar las
+&#x20; variantes dark: de Tailwind para modificar los estilos.
 
-# clases de utilidad, implementar el diseño responsive y
 
-# desarrollar el modo oscuro.
 
-# 
+\## Uso de IA
 
-# También se ha utilizado para resolver errores relacionados
 
-# con la importación de imágenes y su almacenamiento dentro
 
-# del array de videojuegos.
+Durante el desarrollo de la práctica se ha utilizado ChatGPT
 
-# 
+como herramienta de apoyo para comprender Tailwind CSS,
 
-# \## Autopsia
+organizar el desarrollo y resolver errores.
 
-# 
 
-# \### Decisión 1: Utilizar colores personalizados con @theme
 
-# 
+Algunos de los prompts utilizados han sido:
 
-# Inicialmente planteé utilizar únicamente los colores que
 
-# Tailwind proporciona por defecto, ya que resultaba más
 
-# sencillo y no necesitaba definir colores adicionales.
+\- "vamos con la 5 para empezar que, hago un vite y que mas instalo?"
 
-# 
+\- "explica las reglas de tailwind que has puesto"
 
-# Finalmente decidí utilizar dos colores personalizados,
+\- "ahora que haz una checklist como la ultima vez"
 
-# primary y secondary, para mantener una identidad visual
+\- "que es text-primary"
 
-# coherente y cumplir con el sistema de diseño solicitado.
+\- "no va la foto"
 
-# 
+\- "pasamelos completos y explica"
 
-# Esto permite modificar los colores principales de toda la
 
-# página desde un único archivo sin tener que modificar cada
 
-# componente individualmente.
+La IA ha ayudado a generar ejemplos de código, explicar las
 
-# 
+clases de utilidad, implementar el diseño responsive y
 
-# \### Decisión 2: Utilizar Flexbox y Grid según las necesidades
+desarrollar el modo oscuro.
 
-# 
 
-# Para distribuir los elementos de la página decidí utilizar
 
-# Flexbox en las secciones que necesitaban organizar elementos
+También se ha utilizado para resolver errores relacionados
 
-# en una única dirección, como la barra de navegación o la
+con la importación de imágenes y su almacenamiento dentro
 
-# sección principal.
+del array de videojuegos.
 
-# 
 
-# Sin embargo, para el catálogo decidí utilizar Grid, ya que
 
-# permite distribuir las tarjetas en diferentes filas y
+\## Autopsia
 
-# columnas de una manera más sencilla.
 
-# 
 
-# Gracias a los breakpoints de Tailwind, he podido adaptar
+\### Decisión 1: Utilizar colores personalizados con @theme
 
-# el número de columnas al tamaño de la pantalla sin
 
-# necesidad de escribir media queries manualmente.
+
+Inicialmente planteé utilizar únicamente los colores que
+
+Tailwind proporciona por defecto, ya que resultaba más
+
+sencillo y no necesitaba definir colores adicionales.
+
+
+
+Finalmente decidí utilizar dos colores personalizados,
+
+primary y secondary, para mantener una identidad visual
+
+coherente y cumplir con el sistema de diseño solicitado.
+
+
+
+Esto permite modificar los colores principales de toda la
+
+página desde un único archivo sin tener que modificar cada
+
+componente individualmente.
+
+
+
+\### Decisión 2: Utilizar Flexbox y Grid según las necesidades
+
+
+
+Para distribuir los elementos de la página decidí utilizar
+
+Flexbox en las secciones que necesitaban organizar elementos
+
+en una única dirección, como la barra de navegación o la
+
+sección principal.
+
+
+
+Sin embargo, para el catálogo decidí utilizar Grid, ya que
+
+permite distribuir las tarjetas en diferentes filas y
+
+columnas de una manera más sencilla.
+
+
+
+Gracias a los breakpoints de Tailwind, he podido adaptar
+
+el número de columnas al tamaño de la pantalla sin
+
+necesidad de escribir media queries manualmente.
+
+
 
