@@ -1,4 +1,4 @@
-\# M5 - Pixel Perfect | Game Vault
+\# Game Vault
 
 
 
@@ -6,17 +6,15 @@
 
 
 
-Game Vault es una landing page de una tienda ficticia de
-
-videojuegos físicos desarrollada con React, Vite y Tailwind CSS v4.
+Game Vault es una landing page de una tienda ficticia de videojuegos físicos desarrollada mediante React, Vite y Tailwind CSS v4.
 
 
 
-El objetivo de esta práctica es crear una página responsive
+El objetivo es crear una página responsive que se adapte a diferentes tamaños de pantalla, utilizando un sistema de diseño personalizado y permitiendo al usuario alternar entre el modo claro y el modo oscuro.
 
-utilizando las clases de utilidad de Tailwind, un sistema de
 
-diseño personalizado y un modo oscuro.
+
+¿Preparado para comenzar tu próxima aventura?
 
 
 
@@ -24,19 +22,15 @@ diseño personalizado y un modo oscuro.
 
 
 
-Instalar las dependencias:
+1\. Clonar o descargar el repositorio.
 
+2\. Abrir la carpeta del proyecto.
 
+3\. Instalar las dependencias mediante `npm install`.
 
-npm install
+4\. Ejecutar el proyecto mediante `npm run dev`.
 
-
-
-Ejecutar el proyecto:
-
-
-
-npm run dev
+5\. Abrir en el navegador la dirección proporcionada por Vite.
 
 
 
@@ -44,45 +38,29 @@ npm run dev
 
 
 
-La página está dividida en cuatro secciones principales:
+\- La página presenta una tienda ficticia de videojuegos físicos.
 
+\- La barra de navegación permite desplazarse entre las diferentes secciones.
 
+\- Los videojuegos se almacenan en un array de objetos.
 
-\- Barra de navegación con enlaces a las diferentes secciones
+\- Las tarjetas se generan dinámicamente mediante `map()`.
 
-&#x20; y un botón para cambiar entre el modo claro y oscuro.
+\- Cada videojuego muestra su imagen, nombre, plataforma y precio.
 
-\- Sección principal de presentación de la tienda.
+\- El catálogo utiliza Grid para distribuir las tarjetas.
 
-\- Catálogo de videojuegos destacados.
+\- En dispositivos móviles se muestra una columna.
 
-\- Footer con información de la tienda.
+\- A partir de 768px se muestran dos columnas.
 
+\- A partir de 1280px se muestran tres columnas.
 
+\- La sección principal adapta su distribución mediante Flexbox.
 
-Los videojuegos se almacenan en un array de objetos y se
+\- El usuario puede activar o desactivar el modo oscuro mediante un botón.
 
-muestran mediante el componente reutilizable VideojuegoCard.
-
-
-
-La página utiliza un enfoque mobile-first, adaptando la
-
-distribución del contenido según el tamaño de la pantalla:
-
-
-
-\- Móvil (360px): catálogo de una columna.
-
-\- Tablet (768px): catálogo de dos columnas.
-
-\- Escritorio (1280px): catálogo de tres columnas.
-
-
-
-El modo oscuro se controla mediante un estado de React que
-
-añade o elimina la clase dark del contenedor principal.
+\- Los colores de los elementos se modifican mediante las variantes `dark:` de Tailwind.
 
 
 
@@ -90,29 +68,23 @@ añade o elimina la clase dark del contenedor principal.
 
 
 
-\- Utilizar Tailwind CSS v4 con configuración CSS-first.
+\- Se utiliza Tailwind CSS v4 con una configuración CSS-first.
 
-\- Definir dos colores personalizados mediante @theme para
+\- Los colores principales se definen mediante `@theme`.
 
-&#x20; mantener una identidad visual coherente.
+\- Se utiliza un enfoque mobile-first para adaptar la página a diferentes resoluciones.
 
-\- Utilizar Flexbox para la barra de navegación, la sección
+\- Flexbox se utiliza para organizar la barra de navegación, la sección principal y el footer.
 
-&#x20; principal y el footer.
+\- Grid se utiliza para distribuir las tarjetas del catálogo.
 
-\- Utilizar Grid para distribuir las tarjetas de videojuegos.
+\- Los videojuegos se almacenan en un array local en lugar de utilizar una API.
 
-\- Separar únicamente Navbar y VideojuegoCard en componentes
+\- Las tarjetas se generan mediante un componente reutilizable llamado `VideojuegoCard`.
 
-&#x20; independientes para evitar complicar la estructura.
+\- El desplazamiento entre secciones se realiza mediante enlaces de anclaje de HTML.
 
-\- Almacenar los videojuegos en un array local, ya que no es
-
-&#x20; necesario utilizar una API para esta práctica.
-
-\- Utilizar useState para controlar el modo oscuro y las
-
-&#x20; variantes dark: de Tailwind para modificar los estilos.
+\- El modo oscuro se controla mediante `useState`, añadiendo o eliminando la clase `dark` del contenedor principal.
 
 
 
@@ -120,45 +92,29 @@ añade o elimina la clase dark del contenedor principal.
 
 
 
-Durante el desarrollo de la práctica se ha utilizado ChatGPT
-
-como herramienta de apoyo para comprender Tailwind CSS,
-
-organizar el desarrollo y resolver errores.
+Durante el desarrollo he utilizado ChatGPT como herramienta de apoyo para resolver dudas concretas sobre React y Tailwind CSS. La IA se ha utilizado principalmente para organizar el desarrollo, generar ejemplos de código, comprender las clases de utilidad, detectar errores, estudiar alternativas para implementar algunas partes del proyecto y ayudar en la redacción y organización del README.
 
 
 
-Algunos de los prompts utilizados han sido:
+Dos prompts reales relevantes realizados durante el desarrollo fueron:
 
 
-
-\- "vamos con la 5 para empezar que, hago un vite y que mas instalo?"
 
 \- "explica las reglas de tailwind que has puesto"
 
-\- "ahora que haz una checklist como la ultima vez"
-
-\- "que es text-primary"
-
-\- "no va la foto"
-
-\- "pasamelos completos y explica"
+\- "como funciona exactamente lo del darkmode"
 
 
 
-La IA ha ayudado a generar ejemplos de código, explicar las
-
-clases de utilidad, implementar el diseño responsive y
-
-desarrollar el modo oscuro.
+Las respuestas de la IA se han utilizado como apoyo para implementar y comprender las diferentes funcionalidades del proyecto.
 
 
 
-También se ha utilizado para resolver errores relacionados
+Para verificar el código sugerido, he probado la página directamente en el navegador, comprobando la carga de las imágenes, la generación de las tarjetas y el cambio entre el modo claro y el modo oscuro.
 
-con la importación de imágenes y su almacenamiento dentro
 
-del array de videojuegos.
+
+La temática de la tienda ha sido elegida por mí. La IA ha participado en la generación de código, la propuesta de estilos y la resolución de errores durante el desarrollo. También he solicitado explicaciones sobre el código utilizado para comprender su funcionamiento.
 
 
 
@@ -166,59 +122,25 @@ del array de videojuegos.
 
 
 
-\### Decisión 1: Utilizar colores personalizados con @theme
+\### 1. Colores personalizados limitados
 
 
 
-Inicialmente planteé utilizar únicamente los colores que
-
-Tailwind proporciona por defecto, ya que resultaba más
-
-sencillo y no necesitaba definir colores adicionales.
+Una decisión discutible ha sido definir únicamente dos colores personalizados, `primary` y `secondary`, utilizando los colores predeterminados de Tailwind para el resto de los elementos de la página.
 
 
 
-Finalmente decidí utilizar dos colores personalizados,
-
-primary y secondary, para mantener una identidad visual
-
-coherente y cumplir con el sistema de diseño solicitado.
+La alternativa que descarté fue utilizar exclusivamente los colores predeterminados de Tailwind. Elegí definir dos colores personalizados porque permite mantener una identidad visual propia y modificar los colores principales de la tienda desde un único archivo, sin tener que cambiar las clases de cada componente individualmente. Sin embargo, el resto de los colores continúa dependiendo de la paleta predeterminada de Tailwind.
 
 
 
-Esto permite modificar los colores principales de toda la
-
-página desde un único archivo sin tener que modificar cada
-
-componente individualmente.
+\### 2. Control del modo oscuro mediante `useState`
 
 
 
-\### Decisión 2: Utilizar Flexbox y Grid según las necesidades
+Para implementar el modo oscuro decidí utilizar un estado booleano mediante `useState` en el componente `App`. Este estado permite añadir o eliminar la clase `dark` del contenedor principal. Mediante `@custom-variant`, Tailwind detecta esta clase y aplica los estilos correspondientes a los elementos descendientes.
 
 
 
-Para distribuir los elementos de la página decidí utilizar
-
-Flexbox en las secciones que necesitaban organizar elementos
-
-en una única dirección, como la barra de navegación o la
-
-sección principal.
-
-
-
-Sin embargo, para el catálogo decidí utilizar Grid, ya que
-
-permite distribuir las tarjetas en diferentes filas y
-
-columnas de una manera más sencilla.
-
-
-
-Gracias a los breakpoints de Tailwind, he podido adaptar
-
-el número de columnas al tamaño de la pantalla sin
-
-necesidad de escribir media queries manualmente.
+La alternativa que descarté fue utilizar el estado de React para modificar individualmente las clases de cada componente mediante operadores ternarios. Elegí modificar únicamente la clase del contenedor principal porque permite que React se limite a controlar el estado de la página y que Tailwind se encargue de su apariencia, evitando tener que pasar el estado a todos los componentes.
 
